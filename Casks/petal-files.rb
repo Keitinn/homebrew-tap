@@ -7,8 +7,8 @@ cask "petal-files" do
   desc "Multi-pane file manager"
   homepage "https://github.com/Keitinn/petal-files"
 
-  depends_on macos: ">= :sonoma"
   depends_on arch: :arm64
+  depends_on macos: :sonoma
 
   app "Petal Files.app"
 
