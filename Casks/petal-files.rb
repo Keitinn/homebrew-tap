@@ -1,6 +1,6 @@
 cask "petal-files" do
-  version "1.5"
-  sha256 "f37c7317bf84376dd31e3809001d6ab06747e1ca7174fa05855ba5b70ba365e5"
+  version "1.6"
+  sha256 "faa8ae82882995ff5966fdcb0d2ca925662abd850a201b547c4e51c103d28287"
 
   url "https://github.com/Keitinn/homebrew-tap/releases/download/petal-files-v#{version}/PetalFiles-#{version}.dmg"
   name "Petal Files"
